@@ -1,0 +1,271 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #152018;
+  background: #f7f8f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.popup-shell {
+  width: 400px;
+  min-height: 320px;
+  padding: 18px;
+  background: #f7f8f4;
+}
+
+.options-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: #f7f8f4;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.topbar h1,
+.settings-panel h1 {
+  margin: 2px 0 0;
+  font-size: 22px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #516052;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.icon-link,
+.text-link {
+  color: #2f6f4e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.context-pill {
+  width: fit-content;
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  border: 1px solid #d8dfd2;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #3e4a40;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel,
+.score-card,
+.settings-panel {
+  border: 1px solid #d8dfd2;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgb(23 31 25 / 8%);
+}
+
+.panel {
+  padding: 18px;
+}
+
+.panel h2,
+.score-card h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.centered {
+  min-height: 190px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+}
+
+.muted {
+  margin: 0;
+  color: #5f6b62;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.reasoning {
+  margin: 0;
+  color: #334236;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.score-card {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+}
+
+.score-ring {
+  width: 80px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 8px solid #5ca56f;
+  border-radius: 999px;
+  background: #f7fbf4;
+}
+
+.score-ring span {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.score-card.fair .score-ring {
+  border-color: #d69b2d;
+  background: #fff9ec;
+}
+
+.score-card.poor .score-ring {
+  border-color: #c75050;
+  background: #fff1f1;
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #dfe5da;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.category-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #edf1e9;
+  font-size: 13px;
+}
+
+.category-row:last-child {
+  border-bottom: 0;
+}
+
+.category-row strong {
+  color: #223427;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd6ca;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #203325;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.button.primary {
+  border-color: #2f6f4e;
+  background: #2f6f4e;
+  color: #ffffff;
+}
+
+.button.full {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.spinner {
+  width: 32px;
+  aspect-ratio: 1;
+  border: 3px solid #d8dfd2;
+  border-top-color: #2f6f4e;
+  border-radius: 999px;
+  animation: spin 0.8s linear infinite;
+}
+
+.settings-panel {
+  width: min(640px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+}
+
+.settings-panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #2e3d33;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.settings-panel input {
+  width: 100%;
+  border: 1px solid #cbd6ca;
+  border-radius: 7px;
+  padding: 11px 12px;
+  color: #152018;
+}
+
+.saved-message {
+  margin: 0;
+  color: #2f6f4e;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
